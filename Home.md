@@ -1,8 +1,8 @@
 Welcome to the HeiBai wiki!
 
 **Fast Travel:**
-[Core Mechanics](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Core-Mechanics)
-[Vertical Slice Aims](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Vertical-Slice-Aims)
+* [Core Mechanics](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Core-Mechanics)
+* [Vertical Slice Aims](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Vertical-Slice-Aims)
 
 
 _LINKS HERE_
