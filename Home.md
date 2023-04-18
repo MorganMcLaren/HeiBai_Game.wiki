@@ -3,6 +3,7 @@
 Welcome to the HeiBai wiki!
 
 **Fast Travel:**
+* [Concept Art](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Concept-Art)
 * [Core Mechanics](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Core-Mechanics)
 * [Mechanics](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Mechanics)
 * [Vertical Slice Aims](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Vertical-Slice-Aims)
