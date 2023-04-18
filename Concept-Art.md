@@ -1,4 +1,4 @@
-### # Style Mood Board and Initial Sprite Mocks:
+### Style Mood Board and Initial Sprite Mocks:
 
 ![style-moodboard](https://user-images.githubusercontent.com/89058872/232706889-64364838-68bc-45a7-9b10-b2aada560414.png) 
 
@@ -10,7 +10,7 @@ _Sprite Mock Ups_
 
 ***
 
-# Menu Concept Art:
+### Menu Concept Art:
 
 ![title_screen](https://user-images.githubusercontent.com/89058872/232706437-9f2b1d04-bf76-4764-9ea9-a37bc999df6f.png)
 
@@ -27,7 +27,7 @@ _Level Clear Screen_
 
 ***
 
-# Character Concept Art:
+### Character Concept Art:
 
 ![Stationary_EyesClosed_Black](https://user-images.githubusercontent.com/89058872/232708988-9b4a968b-68f3-44e7-823b-463e74079379.png)
 ![Stationary_EyesClosed_White](https://user-images.githubusercontent.com/89058872/232709609-6e353fb0-ea01-4fe8-ad3c-baa75ddf5b2d.png)
@@ -43,7 +43,7 @@ _Final Concept Animation Sheets_
 
 ***
 
-# Environment Concept Art:
+### Environment Concept Art:
 
 ![background concepts - basic boarder - black](https://user-images.githubusercontent.com/89058872/232707473-1e58c454-d051-40b1-956d-f68498091b5a.png)
 
@@ -77,9 +77,9 @@ _Background Concepts_
 
 _Platform Concepts_
 
-**
+***
 
-# Interactable Objects Concept Art:
+### Interactable Objects Concept Art:
 
 ![PaintBucket_Black](https://user-images.githubusercontent.com/89058872/232708538-9521c516-bf17-471d-ace9-40315189b7da.png)
 ![PaintBucket_White](https://user-images.githubusercontent.com/89058872/232708553-64d8d2f7-c632-4964-801e-2d78ee2e05b4.png)
