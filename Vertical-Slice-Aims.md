@@ -1,3 +1,4 @@
+### Final Requirements:
 * Multiple Levels
 * Movement - getting it to feel right
 * Colour Palette - buckets
@@ -6,7 +7,7 @@
 * Level Select
 * Main Menu
 
-**Additional:**
+### Additional:
 * Star Collectibles
 * Score System
 * Win Screen
