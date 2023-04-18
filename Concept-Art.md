@@ -1,4 +1,4 @@
-# Style Mood Board and Initial Sprite Mocks:
+### # Style Mood Board and Initial Sprite Mocks:
 
 ![style-moodboard](https://user-images.githubusercontent.com/89058872/232706889-64364838-68bc-45a7-9b10-b2aada560414.png) 
 
