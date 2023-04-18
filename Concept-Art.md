@@ -8,7 +8,9 @@ _Mood Board_
 
 _Sprite Mock Ups_
 
+<p>
 <b>
+<p>
 
 **Menu Concept Art:**
 
@@ -25,7 +27,9 @@ _Level Select Screen_
 ![cleared](https://user-images.githubusercontent.com/89058872/232706567-fe99eec2-9eb3-44da-82db-9913ae976a47.png)
 _Level Clear Screen_
 
+<p>
 <b>
+<p>
 
 **Character Concept Art:**
 
@@ -41,7 +45,9 @@ _Final Concept Character Sprites_
 
 _Final Concept Animation Sheets_
 
+<p>
 <b>
+<p>
 
 **Environment Concept Art:**
 
@@ -77,7 +83,9 @@ _Background Concepts_
 
 _Platform Concepts_
 
+<p>
 <b>
+<p>
 
 **Interactable Objects Concept Art:**
 
