@@ -4,6 +4,9 @@
 * Resolution (TO BE DONE)
 
 **Unity Import Settings**
+* Setting One
+* Setting Two
+* Etc
 
 # Stylisation
 * Monochromatic Black and White Colour-Scheme
