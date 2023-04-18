@@ -9,6 +9,7 @@ _Mood Board_
 _Sprite Mock Ups_
 
 
+
 **Menu Concept Art:**
 
 ![title_screen](https://user-images.githubusercontent.com/89058872/232706437-9f2b1d04-bf76-4764-9ea9-a37bc999df6f.png)
@@ -25,6 +26,7 @@ _Level Select Screen_
 _Level Clear Screen_
 
 
+
 **Character Concept Art:**
 
 ![Stationary_EyesClosed_Black](https://user-images.githubusercontent.com/89058872/232708988-9b4a968b-68f3-44e7-823b-463e74079379.png)
@@ -38,6 +40,7 @@ _Final Concept Character Sprites_
 ![WalkingAnimation_White](https://user-images.githubusercontent.com/89058872/232709147-47582311-6d17-46f0-bda5-3f388f4cdccc.png)
 
 _Final Concept Animation Sheets_
+
 
 
 **Environment Concept Art:**
@@ -73,6 +76,7 @@ _Background Concepts_
 ![platform concepts - concept 4 - white](https://user-images.githubusercontent.com/89058872/232708348-e8392df9-3a07-4787-ac09-c14e5f3c3a8c.png)
 
 _Platform Concepts_
+
 
 
 **Interactable Objects Concept Art:**
