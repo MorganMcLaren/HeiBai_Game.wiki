@@ -8,4 +8,4 @@ Welcome to the HeiBai wiki!
 ### * [Mechanics](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Mechanics)
 ### * [Vertical Slice Aims](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Vertical-Slice-Aims)
 
-_LINKS HERE_
+_LINKS TO PAGES GO ABOVE HERE_
