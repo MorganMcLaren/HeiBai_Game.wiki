@@ -1,8 +1,8 @@
 **Style Mood Board and Initial Sprite Mocks:**
-![style-moodboard](https://user-images.githubusercontent.com/89058872/232706889-64364838-68bc-45a7-9b10-b2aada560414.png)
+![style-moodboard](https://user-images.githubusercontent.com/89058872/232706889-64364838-68bc-45a7-9b10-b2aada560414.png) 
 _Mood Board_
 
-<img width="706" alt="sprite-concepts" src="https://user-images.githubusercontent.com/89058872/232706874-1808d329-62a0-478e-84b5-daf2f3514697.png">
+<img width="706" alt="sprite-concepts" src="https://user-images.githubusercontent.com/89058872/232706874-1808d329-62a0-478e-84b5-daf2f3514697.png"> 
 _Sprite Mock Ups_
 
 
@@ -20,10 +20,10 @@ _Level Select Screen_
 _Level Clear Screen_
 
 **Character Concept Art:**
-![Stationary_EyesClosed_Black](https://user-images.githubusercontent.com/89058872/232708988-9b4a968b-68f3-44e7-823b-463e74079379.png)
+![Stationary_EyesClosed_Black](https://user-images.githubusercontent.com/89058872/232708988-9b4a968b-68f3-44e7-823b-463e74079379.png) 
 ![Stationary_EyesClosed_White](https://user-images.githubusercontent.com/89058872/232709609-6e353fb0-ea01-4fe8-ad3c-baa75ddf5b2d.png)
 ![Stationary_EyesOpen_Black](https://user-images.githubusercontent.com/89058872/232709012-24b7a2c7-1ad4-444d-90c1-788fe069fe09.png)
-![Stationary_EyesOpen_White](https://user-images.githubusercontent.com/89058872/232709074-04ad2832-536f-4421-b1fe-4ff30da89af2.png)
+![Stationary_EyesOpen_White](https://user-images.githubusercontent.com/89058872/232709074-04ad2832-536f-4421-b1fe-4ff30da89af2.png)  return
 _Final Concept Character Sprites_
 
 ![WalkingAnimation_Black](https://user-images.githubusercontent.com/89058872/232709123-84361d67-a5d8-49e3-b226-1bb3dab24982.png)
