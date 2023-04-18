@@ -1,3 +1,5 @@
+# Welcome to the Heibei wiki!
+
 ![title_screen](https://user-images.githubusercontent.com/89058872/232705247-0d27dfd7-782b-4a29-a7ba-3eb1eaba4b55.png)
 
 ## Fast Travel:
