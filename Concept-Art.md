@@ -20,14 +20,17 @@ _Level Select Screen_
 _Level Clear Screen_
 
 **Character Concept Art:**
-![Stationary_EyesClosed_Black](https://user-images.githubusercontent.com/89058872/232708988-9b4a968b-68f3-44e7-823b-463e74079379.png) 
+
+![Stationary_EyesClosed_Black](https://user-images.githubusercontent.com/89058872/232708988-9b4a968b-68f3-44e7-823b-463e74079379.png)
 ![Stationary_EyesClosed_White](https://user-images.githubusercontent.com/89058872/232709609-6e353fb0-ea01-4fe8-ad3c-baa75ddf5b2d.png)
 ![Stationary_EyesOpen_Black](https://user-images.githubusercontent.com/89058872/232709012-24b7a2c7-1ad4-444d-90c1-788fe069fe09.png)
 ![Stationary_EyesOpen_White](https://user-images.githubusercontent.com/89058872/232709074-04ad2832-536f-4421-b1fe-4ff30da89af2.png)
+
 _Final Concept Character Sprites_
 
 ![WalkingAnimation_Black](https://user-images.githubusercontent.com/89058872/232709123-84361d67-a5d8-49e3-b226-1bb3dab24982.png)
 ![WalkingAnimation_White](https://user-images.githubusercontent.com/89058872/232709147-47582311-6d17-46f0-bda5-3f388f4cdccc.png)
+
 _Final Concept Animation Sheets_
 
 **Environment Concept Art:**
