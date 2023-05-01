@@ -93,3 +93,6 @@ _Star Items Final Concepts_
 ![PortalAnimation_White](https://user-images.githubusercontent.com/89058872/232708675-4b7947e7-dd6e-4d4d-abb5-bc43e7f74675.png)
 
 _End Of Level Portal Final Concepts_
+
+
+Made by Tinyan and Luke, formatted by Adam.
