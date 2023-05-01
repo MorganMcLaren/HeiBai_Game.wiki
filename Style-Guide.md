@@ -16,4 +16,4 @@
 # Scaling
 * TO BE DONE
 
-Made by Tinyan and Adam
+Made by Tinyan and Adam with additions from Luke
