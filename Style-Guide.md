@@ -15,9 +15,11 @@
 * Short, low frame-rate animation (modernised retro feel)
 
 **Colour Palette**
-* Strictly adhere to only using black (#000000) and white (#ffffff)
+
+Strictly adhere to only using black (#000000) and white (#ffffff)
 
 **Size Consistency**
+
 Sprites must fit within the following sized tiles and aim to fill up as much space as possible within the tiles.
 * Player character - 32x32
 * Platforms - 32x96
@@ -25,6 +27,23 @@ Sprites must fit within the following sized tiles and aim to fill up as much spa
 * Stars - 16x16
 * Portal - 48x48
 
+# UI
+
+**Menus and Buttons**
+
+Buttons and menu panels will follow these guidelines:
+* 1px border (but scaled up in final)
+* Indented corners
+* Bevel effect on the bottom
+
+Example
+
+
+**Font**
+
+Disposable Droid BB (free for personal use) is used for all text in the game.
+
+Font weights
 
 
 # Scaling
