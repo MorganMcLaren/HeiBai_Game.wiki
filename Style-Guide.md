@@ -9,9 +9,23 @@
 * Etc
 
 # Stylisation
-* Monochromatic Black and White Colour-Scheme
-* Simple Pixelated Sprites (32x32)
+
+Overall Style
+* Pixel art
 * Short, low frame-rate animation (modernised retro feel)
+
+Colour Palette
+* Strictly adhere to only using black (#000000) and white (#ffffff)
+
+Size Consistency
+* Sprites must fit within the following sized tiles and aim to fill up as much space as possible within the tiles.
+> Player character - 32x32
+> Platforms - 32x96
+> Paint bucket - 16x16
+> Stars - 16x16
+> Portal - 48x48
+
+
 
 # Scaling
 * Platforms fit within 2x1 units.
