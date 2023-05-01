@@ -1,6 +1,6 @@
 ### Final Requirements:
 * Multiple Levels - 10 Minimum
-* Movement - getting it to feel right
+* Movement - should feel like a flash/arcade game
 * Colour Palette - buckets
 * Hazards (Spikes - introduce in second level)
 * Player Death - brings up restart screen
