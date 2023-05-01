@@ -12,7 +12,7 @@
 * Score System
 * Win Screen
 
-### Asset List:
+## Asset List:
 * Playable Character
 * Platforms (normal, death)
 * Interactables (paint bucket, end of level)
