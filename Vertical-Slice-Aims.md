@@ -1,5 +1,5 @@
 ### Final Requirements:
-* Multiple Levels
+* Multiple Levels - 10 Minimum
 * Movement - getting it to feel right
 * Colour Palette - buckets
 * Hazards (Spikes - introduce in second level)
@@ -11,3 +11,5 @@
 * Star Collectibles
 * Score System
 * Win Screen
+
+Made by Tinyan, formatted by Adam
