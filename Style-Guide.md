@@ -16,3 +16,4 @@
 # Scaling
 * TO BE DONE
 
+Made by Tinyan and Adam
