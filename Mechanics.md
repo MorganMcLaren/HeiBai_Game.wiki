@@ -24,3 +24,5 @@ Platforms, when revealed, are able to be stood on by the player. Jumping between
 
 # Goal
 Reaching the goal, a spinning portal, brings up a small menu screen called "the win screen" which allows the player to quit out of the game or move on to the next level.
+
+Made by Adam
