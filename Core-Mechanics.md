@@ -7,4 +7,3 @@
 * Star Collecting Mechanic - collectibles placed around the level (up to three) which triggers a new sprite on the level select and 'win' menu.
 * Player can die from falling out of the level or from touching hazards - death resets level.
 * Goal platform (portal) at the end of the level - win condition.
-* Menu screens: Main menu, level select, settings, pause menu, 'win' menu and 'victory' level.
