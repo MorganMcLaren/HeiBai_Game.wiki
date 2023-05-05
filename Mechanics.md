@@ -1,10 +1,17 @@
-#Collectibles
-Paint bucket collectibles are used to change from the white colourscheme to the black colourscheme.
+# Collectibles
+### Paint Bucket
+Paint bucket collectibles are used to change from the white colourscheme to the black colourscheme and make up the primary core mechanic of the game. Objects in the scene that are the opposite colour as the paint bucket dissappear and become intangible while objects of the opposite colour appear and become tangible. Alongside this, the background becomes, predominantly, the same colour as the bucket used. Some items, such as the player, the goal and hazards, are always visible and tangible in both modes.
+
+### Stars
+Star collectibles are optional collectibles the player can earn from level to level. You can collect three stars per level and collecting all three stars will reward the player with an alternative level select button that shows you have collected all three stars on that level previously.
+
 # Movement
 The movement is a rigidbody within a 2D tile map with a custom movement script utilising 2D vector movement through a player input control scheme different to the normally used one provided by the Unity system.
 
 ## Player
 The player uses either the Up, Down, Left & Right or W, S, A & D movement keys. Up and W are used to jump, and space can be used also. The player is able to jump diagonally but are restricted to moving side to side on the ground like most traditional platforming games
+
+The player is unable to walk through wall hazards or platforms and must use these two objects to avoid hazardous spikes and falling to their death in order to reach the goal at the end of the level, in the form of a portal.
 
 # Hazards
 Hitting the hazard - burning flames - kills the player and instantly resets the level. Falling out of the map also resets the level.
