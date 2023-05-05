@@ -3,7 +3,7 @@
 * Movement - should feel like a flash/arcade game
 * Colour Palette - buckets
 * Hazards (Spikes - introduce in second level)
-* Player Death - brings up restart screen
+* Player Death - resets level
 * Level Select
 * Main Menu
 
