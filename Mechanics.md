@@ -20,4 +20,7 @@ Hitting the hazard - burning flames - kills the player and instantly resets the 
 Walls are like hazards as they make traversing the map harder. However, they do not kill the player and instead act as a physical barrier which prevents you from travelling in certain directions. They can also be used like platforms.
 
 # Platforms
-Platforms, when revealed, are able to be stood on by the player. Jumping between platforms in order forms the second part of the core gameplay loop.
+Platforms, when revealed, are able to be stood on by the player. Jumping between platforms in order to reach the goal at the end of the level forms the second part of the core gameplay loop.
+
+# Goal
+Reaching the goal, a spinning portal, brings up a small menu screen called "the win screen" which allows the player to quit out of the game or move on to the next level.
