@@ -1,6 +1,6 @@
 # Collectibles
 ### Paint Bucket
-Paint bucket collectibles are used to change from the white colourscheme to the black colourscheme and make up the primary core mechanic of the game. Objects in the scene that are the opposite colour as the paint bucket dissappear and become intangible while objects of the opposite colour appear and become tangible. Alongside this, the background becomes, predominantly, the same colour as the bucket used. Some items, such as the player, the goal and hazards, are always visible and tangible in both modes.
+Paint bucket collectibles are used to change from the white colourscheme to the black colourscheme and make up the primary core mechanic of the game as well as form the first part of the core gameplay loop. Objects in the scene that are the opposite colour as the paint bucket dissappear and become intangible while objects of the opposite colour appear and become tangible. Alongside this, the background becomes, predominantly, the same colour as the bucket used. Some items, such as the player, the goal and hazards, are always visible and tangible in both modes.
 
 ### Stars
 Star collectibles are optional collectibles the player can earn from level to level. You can collect three stars per level and collecting all three stars will reward the player with an alternative level select button that shows you have collected all three stars on that level previously.
@@ -19,5 +19,5 @@ Hitting the hazard - burning flames - kills the player and instantly resets the 
 ## Walls
 Walls are like hazards as they make traversing the map harder. However, they do not kill the player and instead act as a physical barrier which prevents you from travelling in certain directions. They can also be used like platforms.
 
-#Platforms
-Platforms, when revealed, are able to be stood on by the player. Jumping between platforms forms the second part of the core gameplay loop.
+# Platforms
+Platforms, when revealed, are able to be stood on by the player. Jumping between platforms in order forms the second part of the core gameplay loop.
