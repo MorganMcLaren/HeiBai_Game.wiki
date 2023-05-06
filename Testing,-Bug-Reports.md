@@ -20,7 +20,7 @@
 # Bug Reporting Format: 
 This format must be used when reporting bugs in the issue tracker. Hand to test lead preferably, but use format if this is not possible:
 
-## BASIC BUG TRACKER TEMPLATE
+### BASIC BUG TRACKER TEMPLATE
 **Describe the bug** 
 
 A clear and concise description of what the bug is.
