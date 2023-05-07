@@ -70,4 +70,4 @@ Font weights used for text in the UI:
 * Any other text on screen - regular
 
 ___
-Technical section by Adam Marsh, Stylisation and below by Tinyan Ng with additions from Luke Holdsworth
+Technical section by Adam Marsh, Stylisation section by Tinyan Ng with additions from Luke Holdsworth
