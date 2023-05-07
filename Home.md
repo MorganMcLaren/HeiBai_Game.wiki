@@ -6,6 +6,7 @@
 ### * [Concept Art](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Concept-Art)
 ### * [Core Mechanics](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Core-Mechanics)
 ### * [Mechanics](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Mechanics)
+### * [Coding Standards & How it works]
 ### * [Vertical Slice Aims](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Vertical-Slice-Aims)
 
 _LINKS TO PAGES GO ABOVE HERE_
