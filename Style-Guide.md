@@ -3,7 +3,7 @@
 * Camera Aspect Ratio: 720x480
 * Resolution: 720x480
 
-**Unity Import Settings**
+**Unity Import Settings for Sprites**
 * Ensure display is set to Point (no filter).
 * Ensure quality is set to max.
 
