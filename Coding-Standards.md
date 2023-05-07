@@ -1,4 +1,4 @@
-###Coding standard and format
+### Coding standard and format
 
 The game is coded in the programing language C# like most Unity made projects.
 
