@@ -101,5 +101,5 @@ _Star Items Final Concepts_
 
 _End Of Level Portal Final Concepts_
 
-
-Made by Tinyan and Luke, formatted by Adam.
+___
+Assets by Luke Holdsworth and Tinyan Ng, additionally formatted by Adam Marsh.
