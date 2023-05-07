@@ -26,6 +26,7 @@ Sprites must fit within the following sized tiles and aim to fill up as much spa
 * Paint bucket - 16x16
 * Stars - 16x16
 * Portal - 48x48
+* Background - 960x640
 
 # UI
 
