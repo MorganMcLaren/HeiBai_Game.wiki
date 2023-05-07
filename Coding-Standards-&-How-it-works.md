@@ -1,6 +1,6 @@
 ### Coding standard and format
 
-The game is coded in the programing language C# like most Unity made projects.
+The game is coded in the programming language C# like most Unity made projects.
 
 * camelCase is used for all scripts written by developers
 * _snakeCase is used by all scripts written by Brad Power
@@ -12,7 +12,7 @@ In order to accommodate the colour switching through tags, all objects that have
 ### _Multi-layered Object example: Player_Actual_
 
 Player_Actual (Parent)
-* tag "PlayerColider"  This collider is what interacts with the world
+* tag "PlayerCollider"  This collider is what interacts with the world
 * StarPickups This script is what scoops up the stars and stores the amount collected
 
 BPlayer (Child)
@@ -27,8 +27,8 @@ WPlayer (Child)
 
 _Other Objects that perform this action include:_
 
-* The portal
-* The Stars
+* Portal
+* Stars
 
 The Objects in the scene that don't need to swap have two versions, a white and a black, each tagged appropriately so they appear and have colliders when they need to or disappear and become no clip when they aren't needed.
 
@@ -38,7 +38,7 @@ The Objects in the scene that don't need to swap have two versions, a white and 
 
   
  
-
+---
 Written by Morgan McLaren
 
    
