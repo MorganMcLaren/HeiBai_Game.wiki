@@ -9,7 +9,7 @@ In order to accommodate the colour switching through tags, all objects that have
 
 -------------------------------------------------------------------------------
 
-_Multi-layered Object example: Player_Actual_
+### _Multi-layered Object example: Player_Actual_
 
 Player_Actual (Parent)
 * tag "PlayerColider"  This collider is what interacts with the world
@@ -25,7 +25,7 @@ WPlayer
 
 -------------------------------------------------------------------------------------
 
-_Other Objects that perform this action include:_
+### _Other Objects that perform this action include:_
 
 * The portal
 * The Stars
