@@ -7,9 +7,12 @@
 * Ensure display is set to Point (no filter).
 * Ensure quality is set to max.
 
-**Scaling**
-* Platforms fit within 2x1 units.
+**Scaling for Gameplay**
 * The maximum distance the player can jump up and across is 2x3 units.
+* Platforms fit within 2x1 units (see sprite scaling for more detail).
+* Walls fit within 1x2 units but are much thicker than platforms, about 0.5 of unit (see sprite scaling)
+* The outer edge of the portal's inner circle is the hitbox related to completing the level and that hitbox is approximately 2x2 units (see sprite scaling).
+* Buckets and stars are the same size, fit within 1x1 unit and have a hitbox approximately 0.5x0.5 units (see sprite scaling).
 
 # Stylisation
 
