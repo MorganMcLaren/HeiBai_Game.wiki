@@ -44,6 +44,13 @@ _Final Concept Animation Sheets_
 ***
 
 ### Environment Concept Art:
+![early concept smaller 2](https://user-images.githubusercontent.com/127714987/236658968-d9ceaf69-7c21-41ee-9606-7dfdc1d6813d.png)
+
+![early concept smaller 3](https://user-images.githubusercontent.com/127714987/236658972-dba943dd-a90c-4a33-8f52-ff9ec9674486.png)
+
+![early concept smaller 1](https://user-images.githubusercontent.com/127714987/236658964-e0e4f9b7-bfbe-44db-a98e-a9300711bb12.png)
+
+_Early Environment Concepts_
 
 ![background concepts - basic boarder - black](https://user-images.githubusercontent.com/89058872/232707473-1e58c454-d051-40b1-956d-f68498091b5a.png)
 
