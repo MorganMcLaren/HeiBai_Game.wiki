@@ -1,6 +1,7 @@
 # Welcome to the Heibai wiki!
 
-![title_screen](https://user-images.githubusercontent.com/89058872/232705247-0d27dfd7-782b-4a29-a7ba-3eb1eaba4b55.png)
+<img width="810" alt="Screen Shot 2023-05-07 at 10 54 02 pm" src="https://user-images.githubusercontent.com/127713300/236685031-081f0b4b-872b-4a75-9ea2-fc8bf4d234c7.png">
+
 
 ## Fast Travel:
 ### * [Concept Art](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Concept-Art)
