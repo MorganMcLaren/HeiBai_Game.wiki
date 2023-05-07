@@ -7,7 +7,7 @@
 3. Upon opening the game, the menu will be shown. They should click ‘Start’ 
 4. Once “Start” is selected, level one begins, which introduces main mechanic of color swapping
 5. Once level 1 passed, win screen pops up, and prompts to click ‘level select’ 
-6. On the level select screen, the player clicks the next numerical level. 
+6. On the level select screen, the player clicks "Next Level" on the win screen to preceed. 
 7. This is repeated for each numerical level until either 5 minutes has elapsed, or until levels 1-10 are completed. Ensure to watch and listen for
    any bugs or issues and take notes of what they player is saying 
 8. If level 10 is completed within the 5 minutes time frame, the end cutscene is played and the game is ‘won’. _5 minute experience is over._ 
