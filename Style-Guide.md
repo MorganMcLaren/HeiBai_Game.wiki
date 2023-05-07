@@ -33,6 +33,18 @@ Sprites must fit within the following sized tiles and aim to fill up as much spa
 * Background - 960x640
 <img width="671" alt="Screen Shot 2023-05-07 at 10 09 23 pm" src="https://user-images.githubusercontent.com/127713300/236682743-f9bd48a1-42aa-40a7-8721-83128e5ed5e1.png">
 
+**Animations**
+
+General guidelines:
+* Animations are drawn in 8fps (this can be slightly altered after importing into Unity, but should not be changed drastically)
+* Sprite sheets: each frame of the animation takes up one time (according to size of sprite as detailed above) and horizontally laid out in sequence.
+
+Animations required:
+* Character walking
+* Character jumping
+* Portal swirl
+
+
 
 **Background Art**
 
