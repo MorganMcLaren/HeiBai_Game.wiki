@@ -15,11 +15,11 @@ Player_Actual (Parent)
 * tag "PlayerColider"  This collider is what interacts with the world
 * StarPickups This script is what scoops up the stars and stores the amount collected
 
-BPlayer
+BPlayer (Child)
 * tag "Black"  This interacts with the ColourSwitcher script and when it activates, the script knows to turn on or off this object.
 * Houses the animated black character sprite.
 
-WPlayer
+WPlayer (Child)
 * tag "White"  This interacts with the ColourSwitcher script and when it activates, the script knows to turn on or off this object.
 * Houses the animated white character sprite
 
