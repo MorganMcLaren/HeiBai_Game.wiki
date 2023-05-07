@@ -5,17 +5,16 @@
    player.
 2. Once they have consented, they will begin the game. _5 minute experience begins now_
 3. Upon opening the game, the menu will be shown. They should click ‘Start’ 
-4. Once “Start” is selected, beginning cutscene is played 
-5. After the cutscene, level one begins, which introduces main mechanic of color swapping
-6. Once level 1 passed, win screen pops up, and prompts to click ‘level select’ 
-7. On the level select screen, the player clicks the next numerical level. 
-8. This is repeated for each numerical level until either 5 minutes has elapsed, or until levels 1-10 are completed. Ensure to watch and listen for
+4. Once “Start” is selected, level one begins, which introduces main mechanic of color swapping
+5. Once level 1 passed, win screen pops up, and prompts to click ‘level select’ 
+6. On the level select screen, the player clicks the next numerical level. 
+7. This is repeated for each numerical level until either 5 minutes has elapsed, or until levels 1-10 are completed. Ensure to watch and listen for
    any bugs or issues and take notes of what they player is saying 
-9. If level 10 is completed within the 5 minutes time frame, the end cutscene is played and the game is ‘won’. _5 minute experience is over._ 
-10. After the completion of the test, whether the game is won or not, the player must now fill out the survey and submit it. Ensure they use as
+8. If level 10 is completed within the 5 minutes time frame, the end cutscene is played and the game is ‘won’. _5 minute experience is over._ 
+9. After the completion of the test, whether the game is won or not, the player must now fill out the survey and submit it. Ensure they use as
     much detail as possible, and keep your notes. 
-11. Once one player is done, move onto the next. 
-12. After all testing is complete, notes are handed to the test lead to be compiled and results brought together.
+10. Once one player is done, move onto the next. 
+11. After all testing is complete, notes are handed to the test lead to be compiled and results brought together.
 
 # Bug Reporting Format: 
 This format must be used when reporting bugs in the issue tracker. Hand to test lead preferably, but use format if this is not possible:
