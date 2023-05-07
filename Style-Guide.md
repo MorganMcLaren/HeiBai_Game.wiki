@@ -1,7 +1,7 @@
 # Technical
 * Tile size 32x32
 * Camera Aspect Ratio: 720x480
-* Resolution (TO BE DONE)
+* Resolution: 720x480
 
 **Unity Import Settings**
 * Ensure display is set to Point (no filter).
