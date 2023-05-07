@@ -8,6 +8,10 @@
 * Setting Two
 * Etc
 
+**Scaling**
+* Platforms fit within 2x1 units.
+* The maximum distance the player can jump up and across is 2x3 units.
+
 # Stylisation
 
 **Overall Style**
@@ -16,7 +20,7 @@
 
 **Colour Palette**
 
-Strictly adhere to only using black (#000000) and white (#ffffff)
+Strictly adhere to only using black (#000000) and white (#ffffff).
 
 **Size Consistency**
 
@@ -27,6 +31,15 @@ Sprites must fit within the following sized tiles and aim to fill up as much spa
 * Stars - 16x16
 * Portal - 48x48
 * Background - 960x640
+<img width="671" alt="Screen Shot 2023-05-07 at 10 09 23 pm" src="https://user-images.githubusercontent.com/127713300/236682743-f9bd48a1-42aa-40a7-8721-83128e5ed5e1.png">
+
+
+**Background Art**
+
+Backgrounds must have both black and white in them, and cannot be overly complex. Any aesthetic choices must take the level's platform placement into consideration. A border of the opposing colour must be used. Narrative is told through these backgrounds.
+
+* Aspect Ratio/Canvas size - 240x160
+
 
 # UI
 
@@ -37,18 +50,24 @@ Buttons and menu panels will follow these guidelines:
 * Indented corners
 * Bevel effect on the bottom
 
-Example
+Examples:
+
+<img width="556" alt="Screen Shot 2023-05-07 at 10 13 49 pm" src="https://user-images.githubusercontent.com/127713300/236682852-95f88fd9-c0cc-4e68-8316-2ef7748ee982.png">
+
 
 
 **Font**
 
 Disposable Droid BB (free for personal use) is used for all text in the game.
 
-Font weights
+<img width="759" alt="Screen Shot 2023-05-07 at 10 21 06 pm" src="https://user-images.githubusercontent.com/127713300/236683254-6069c86d-ecc5-44e2-bd88-f1f7690d6ddf.png">
 
+Font weights used for text in the UI:
+* Title - bold
+* Menu headings (paused/clear) - bold
+* Words inside buttons (resume/quit etc) - regular
+* Numbers inside buttons (level select buttons) - bold
+* Any other text on screen - regular
 
-# Scaling
-* Platforms fit within 2x1 units.
-* The maximum distance the player can jump up and across is 2x3 units.
-
-Made by Tinyan and Adam with additions from Luke
+___
+Technical section by Adam, Stylisation and below by Tinyan with additions from Luke
