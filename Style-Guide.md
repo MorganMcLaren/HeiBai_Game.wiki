@@ -4,9 +4,8 @@
 * Resolution (TO BE DONE)
 
 **Unity Import Settings**
-* Setting One
-* Setting Two
-* Etc
+* Ensure display is set to Point (no filter).
+* Ensure quality is set to max.
 
 **Scaling**
 * Platforms fit within 2x1 units.
