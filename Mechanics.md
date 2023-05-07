@@ -1,6 +1,6 @@
 # Collectibles
 ### Paint Bucket
-Paint bucket collectibles are used to change from the white colourscheme to the black colourscheme and make up the primary core mechanic of the game as well as form the first part of the core gameplay loop. Objects in the scene that are the opposite colour as the paint bucket dissappear and become intangible while objects of the opposite colour appear and become tangible. Alongside this, the background becomes, predominantly, the same colour as the bucket used. Some items, such as the player, the goal and hazards, are always visible and tangible in both modes.
+Paint bucket collectibles are used to change from the white colour scheme to the black colour scheme and make up the primary core mechanic of the game as well as form the first part of the core gameplay loop. Objects in the scene that are the opposite colour as the paint bucket disappear and become intangible while objects of the opposite colour appear and become tangible. Alongside this, the background becomes, predominantly, the same colour as the bucket used. Some items, such as the player, the goal and hazards, are always visible and tangible in both modes.
 
 ### Stars
 Star collectibles are optional collectibles the player can earn from level to level. You can collect three stars per level and collecting all three stars will reward the player with an alternative level select button that shows you have collected all three stars on that level previously.
@@ -23,6 +23,6 @@ Walls are like hazards as they make traversing the map harder. However, they do 
 Platforms, when revealed, are able to be stood on by the player. Jumping between platforms in order to reach the goal at the end of the level forms the second part of the core gameplay loop.
 
 # Goal
-Reaching the goal, a spinning portal, brings up a small menu screen called "the win screen" which allows the player to quit out of the game or move on to the next level.
-
-Made by Adam
+Reaching the goal, a spinning portal, brings up a small menu screen called "the win screen" which allows the player to quit back to the main menu or move on to the next level.
+___
+Written by Adam Marsh
