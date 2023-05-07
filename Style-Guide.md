@@ -14,7 +14,7 @@
 
 # Stylisation
 
-**Overall Style**
+### Art
 * Pixel art
 * Short, low frame-rate animation (modernised retro feel)
 
@@ -41,7 +41,7 @@ Backgrounds must have both black and white in them, and cannot be overly complex
 * Aspect Ratio/Canvas size - 240x160
 
 
-# UI
+### UI
 
 **Menus and Buttons**
 
