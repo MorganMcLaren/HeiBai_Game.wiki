@@ -22,7 +22,7 @@ WPlayer
 * tag "White"  This interacts with the ColourSwitcher script and when it activates, the script knows to turn on or off this object.
 * Houses the animated white character sprite
 
-
+-------------------------------------------------------------------------------------
 
 _Other Objects that perform this action include:_
 
