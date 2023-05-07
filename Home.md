@@ -9,5 +9,8 @@
 ### * [Mechanics](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Mechanics)
 ### * [Coding Standards & How it works](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Coding-Standards-&-How-it-works)
 ### * [Vertical Slice Aims](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Vertical-Slice-Aims)
+### * [Testing, Bug Reports](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Testing,-Bug-Reports)
+### * [Story](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Story)
+### * [Style Guide](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Style-Guide)
 
 _LINKS TO PAGES GO ABOVE HERE_
