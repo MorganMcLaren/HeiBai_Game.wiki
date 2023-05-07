@@ -25,7 +25,7 @@ WPlayer
 
 -------------------------------------------------------------------------------------
 
-### _Other Objects that perform this action include:_
+_Other Objects that perform this action include:_
 
 * The portal
 * The Stars
