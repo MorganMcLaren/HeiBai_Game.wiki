@@ -1,23 +1,20 @@
 ### Final Requirements:
-* Multiple Levels - 10 Minimum
+* 10 levels minimum
 * Movement - should feel like a flash/arcade game
-* Colour Palette - buckets
-* Hazards (Spikes - introduce in second level)
-* Player Death - resets level
-* Level Select
-* Main Menu
+* Colour switch mechanic functional
+* Player Death and level reset
+* Hazards
+* Star collectibles and score system
+* Level select
+* Main menu (title screen)
+* Win screen
 
-### Additional:
-* Star Collectibles
-* Score System
-* Win Screen
-
-## Asset List:
+### Asset List:
 * Playable Character
 * Platforms (normal, death)
-* Interactables (paint bucket, end of level)
-* Collectibles (Stars)
-* UI - All On Screen Buttons
+* Interactables (paint bucket, portal)
+* Collectibles (stars)
+* UI - all on-screen Buttons
 * Backgrounds - swap depending on the colour needed
-
-Made by Tinyan, formatted by Adam
+___
+Written by Tinyan Ng, formatted by Adam Marsh
