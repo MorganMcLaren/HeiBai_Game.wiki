@@ -40,7 +40,7 @@ Sprites must fit within the following sized tiles and aim to fill up as much spa
 
 General guidelines:
 * Animations are drawn in 8fps (this can be slightly altered after importing into Unity, but should not be changed drastically)
-* Sprite sheets: each frame of the animation takes up one time (according to size of sprite as detailed above) and horizontally laid out in sequence.
+* Sprite sheets: each frame of the animation takes up one tile (according to size of sprite as detailed above) and horizontally laid out in sequence.
 
 Animations required:
 * Character walking
