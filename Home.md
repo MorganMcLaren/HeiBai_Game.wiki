@@ -2,6 +2,8 @@
 
 <img width="810" alt="Screen Shot 2023-05-07 at 10 54 02 pm" src="https://user-images.githubusercontent.com/127713300/236685031-081f0b4b-872b-4a75-9ea2-fc8bf4d234c7.png">
 
+## About
+_Heibai_ is a short 2D platformer where the player traverses an unfamiliar place collecting stars to repair your ship and escape into space.
 
 ## Fast Travel:
 ### * [Coding Standards & How it works](https://github.com/MorganMcLaren/HeiBai_Game/wiki/Coding-Standards-&-How-it-works)
