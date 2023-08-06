@@ -3,7 +3,7 @@
 <img width="810" alt="Screen Shot 2023-05-07 at 10 54 02 pm" src="https://user-images.githubusercontent.com/127713300/236685031-081f0b4b-872b-4a75-9ea2-fc8bf4d234c7.png">
 
 ## About
-_Heibai_ is a short 2D platformer where the player traverses an unfamiliar place collecting stars to repair your ship and escape into space.
+_Heibai_ is a cozy and casual feeling game about a little spaceman who crash lands on small planet and loses all of the stars which power his ship. In this short 2D puzzle-platformer, the player must traverse through a series of small levels in order to reach the end of the game, all the while collecting as many stars as they choose in order to pass the levels.
 
 
 ## Fast Travel:
